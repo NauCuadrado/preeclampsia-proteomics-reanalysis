@@ -1,0 +1,7 @@
+cohort,tier,lo,hi,n,n_pe,share_of_cohort,observed_prevalence,sens_cumulative_from_tier,spec_cumulative_from_tier,ppv_pop4pct_from_tier,nnt_aspirin_from_tier,recommended_action
+stanford,Low,0.0,0.1,6,0,0.16666666666666666,0.0,1.0,0.0,,,Standard antenatal care
+stanford,Moderate,0.1,0.3,10,4,0.2777777777777778,0.4,1.0,0.3333333333333333,0.058823529411764705,56.66666666666666,Low-dose aspirin (75–150 mg/day) from < 16 w
+stanford,High,0.3,1.01,20,14,0.5555555555555556,0.7,0.7777777777777778,0.6666666666666666,0.08860759493670887,37.619047619047606,Aspirin + serial uterine Doppler + tertiary referral
+detroit,Low,0.0,0.1,50,6,0.33557046979865773,0.12,1.0,0.0,,,Standard antenatal care
+detroit,Moderate,0.1,0.3,29,4,0.19463087248322147,0.13793103448275862,0.8983050847457628,0.4888888888888889,0.06823448631018798,48.85115303983227,Low-dose aspirin (75–150 mg/day) from < 16 w
+detroit,High,0.3,1.01,70,49,0.4697986577181208,0.7,0.8305084745762712,0.7666666666666667,0.12915129151291516,25.8095238095238,Aspirin + serial uterine Doppler + tertiary referral

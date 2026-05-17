@@ -1,0 +1,120 @@
+{
+  "setup": {
+    "ga_cutoff": 20.0,
+    "population_prevalence": 0.04,
+    "aspirin_rr": 0.7,
+    "seed": 0
+  },
+  "tiers": [
+    {
+      "label": "Low",
+      "lo": 0.0,
+      "hi": 0.1,
+      "action": "Standard antenatal care"
+    },
+    {
+      "label": "Moderate",
+      "lo": 0.1,
+      "hi": 0.3,
+      "action": "Low-dose aspirin (75\u2013150 mg/day) from < 16 w"
+    },
+    {
+      "label": "High",
+      "lo": 0.3,
+      "hi": 1.01,
+      "action": "Aspirin + serial uterine Doppler + tertiary referral"
+    }
+  ],
+  "tier_table": [
+    {
+      "cohort": "stanford",
+      "tier": "Low",
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 6,
+      "n_pe": 0,
+      "share_of_cohort": 0.16666666666666666,
+      "observed_prevalence": 0.0,
+      "sens_cumulative_from_tier": 1.0,
+      "spec_cumulative_from_tier": 0.0,
+      "ppv_pop4pct_from_tier": NaN,
+      "nnt_aspirin_from_tier": NaN,
+      "recommended_action": "Standard antenatal care"
+    },
+    {
+      "cohort": "stanford",
+      "tier": "Moderate",
+      "lo": 0.1,
+      "hi": 0.3,
+      "n": 10,
+      "n_pe": 4,
+      "share_of_cohort": 0.2777777777777778,
+      "observed_prevalence": 0.4,
+      "sens_cumulative_from_tier": 1.0,
+      "spec_cumulative_from_tier": 0.3333333333333333,
+      "ppv_pop4pct_from_tier": 0.058823529411764705,
+      "nnt_aspirin_from_tier": 56.66666666666666,
+      "recommended_action": "Low-dose aspirin (75\u2013150 mg/day) from < 16 w"
+    },
+    {
+      "cohort": "stanford",
+      "tier": "High",
+      "lo": 0.3,
+      "hi": 1.01,
+      "n": 20,
+      "n_pe": 14,
+      "share_of_cohort": 0.5555555555555556,
+      "observed_prevalence": 0.7,
+      "sens_cumulative_from_tier": 0.7777777777777778,
+      "spec_cumulative_from_tier": 0.6666666666666666,
+      "ppv_pop4pct_from_tier": 0.08860759493670887,
+      "nnt_aspirin_from_tier": 37.619047619047606,
+      "recommended_action": "Aspirin + serial uterine Doppler + tertiary referral"
+    },
+    {
+      "cohort": "detroit",
+      "tier": "Low",
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 50,
+      "n_pe": 6,
+      "share_of_cohort": 0.33557046979865773,
+      "observed_prevalence": 0.12,
+      "sens_cumulative_from_tier": 1.0,
+      "spec_cumulative_from_tier": 0.0,
+      "ppv_pop4pct_from_tier": NaN,
+      "nnt_aspirin_from_tier": NaN,
+      "recommended_action": "Standard antenatal care"
+    },
+    {
+      "cohort": "detroit",
+      "tier": "Moderate",
+      "lo": 0.1,
+      "hi": 0.3,
+      "n": 29,
+      "n_pe": 4,
+      "share_of_cohort": 0.19463087248322147,
+      "observed_prevalence": 0.13793103448275862,
+      "sens_cumulative_from_tier": 0.8983050847457628,
+      "spec_cumulative_from_tier": 0.4888888888888889,
+      "ppv_pop4pct_from_tier": 0.06823448631018798,
+      "nnt_aspirin_from_tier": 48.85115303983227,
+      "recommended_action": "Low-dose aspirin (75\u2013150 mg/day) from < 16 w"
+    },
+    {
+      "cohort": "detroit",
+      "tier": "High",
+      "lo": 0.3,
+      "hi": 1.01,
+      "n": 70,
+      "n_pe": 49,
+      "share_of_cohort": 0.4697986577181208,
+      "observed_prevalence": 0.7,
+      "sens_cumulative_from_tier": 0.8305084745762712,
+      "spec_cumulative_from_tier": 0.7666666666666667,
+      "ppv_pop4pct_from_tier": 0.12915129151291516,
+      "nnt_aspirin_from_tier": 25.8095238095238,
+      "recommended_action": "Aspirin + serial uterine Doppler + tertiary referral"
+    }
+  ]
+}
