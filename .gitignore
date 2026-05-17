@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.python-version
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebook / cache
+.ipynb_checkpoints/
+.cache/
+
+# Manuscript artefacts (not part of reviewer-facing repo)
+manuscript/
+*.docx
+*.ris
+~$*
+
+# Large raw data — fetched from Figshare, see data/raw/README.md
+data/raw/*.xlsx
+
+# Build / logs
+*.log
+build/
+dist/
+
+# OneDrive / filesystem-level temp files (random suffix after a dot)
+.*.csv.*
+.*.json.*
+.*.npz.*
+
+# Mendeley lock files
+*.bak

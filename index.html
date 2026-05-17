@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Preeclampsia proteomics reanalysis — analyses and traceability</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --ink: #1f3a5f;
+    --ink-soft: #2b4661;
+    --accent: #c75d2c;
+    --good: #3d6b3a;
+    --bg: #fafbfc;
+    --card: #ffffff;
+    --rule: #e6e9ed;
+    --muted: #5b6470;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    color: #1a1d22;
+    background: var(--bg);
+    line-height: 1.55;
+  }
+  header {
+    background: linear-gradient(180deg, #ffffff 0%, #f1f4f7 100%);
+    border-bottom: 1px solid var(--rule);
+    padding: 36px 24px 28px;
+  }
+  header .inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  header h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+  header .sub {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 800px;
+  }
+  main {
+    max-width: 1100px;
+    margin: 28px auto 60px;
+    padding: 0 24px;
+  }
+  h2 {
+    font-size: 19px;
+    color: var(--ink);
+    margin: 36px 0 14px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px;
+  }
+  h2:first-of-type { margin-top: 8px; }
+  p { margin: 8px 0; }
+  .headline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin: 14px 0 6px;
+  }
+  .h-card {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .h-card .num {
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .h-card .label {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 2px;
+  }
+  table.metrics {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 20px;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 14px;
+  }
+  table.metrics th, table.metrics td {
+    padding: 9px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--rule);
+  }
+  table.metrics th {
+    background: #f4f6f8;
+    font-weight: 600;
+    color: var(--ink);
+    font-size: 13px;
+    letter-spacing: 0.01em;
+  }
+  table.metrics tr:last-child td { border-bottom: none; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 16px 18px;
+  }
+  .card h3 {
+    margin: 0 0 6px;
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .card .tag {
+    display: inline-block;
+    background: #eef2f6;
+    color: var(--ink-soft);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 10px;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+  }
+  .card p {
+    font-size: 14px;
+    color: #313842;
+    margin: 4px 0 10px;
+  }
+  .card .links {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .card .links a { margin-right: 14px; }
+  a { color: var(--ink); text-decoration: none; border-bottom: 1px solid #c9d1da; }
+  a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  .fig-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-top: 8px;
+  }
+  .fig {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .fig img {
+    width: 100%;
+    display: block;
+    background: #fff;
+  }
+  .fig .cap {
+    padding: 10px 12px;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--rule);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12.5px;
+    padding: 24px 0;
+    border-top: 1px solid var(--rule);
+    margin-top: 40px;
+  }
+  code {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13px;
+    background: #f1f4f7;
+    padding: 1px 5px;
+    border-radius: 3px;
+    color: var(--ink-soft);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>Preeclampsia proteomics reanalysis — analyses and traceability</h1>
+    <p class="sub">
+      Secondary reanalysis of the public <em>Proteomic Models in Preeclampsia</em>
+      registry (Ghaemi <em>et al.</em>, 2022). This page indexes every
+      analysis script, every results folder, and every publication
+      figure. All artefacts on this page were produced by the code in
+      <code>src/</code> and <code>scripts/</code>; their inputs and
+      outputs live under <code>data/</code> and <code>results/</code>.
+    </p>
+  </div>
+</header>
+
+<main>
+
+<h2>Headline numbers</h2>
+<div class="headline">
+  <div class="h-card">
+    <div class="num">0.83</div>
+    <div class="label">Detroit patient-level AUC, samples &lt; 20 weeks (95% CI 0.76–0.90)</div>
+  </div>
+  <div class="h-card">
+    <div class="num">0.80</div>
+    <div class="label">Stanford patient-level AUC, samples &lt; 20 weeks (95% CI 0.62–0.93)</div>
+  </div>
+  <div class="h-card">
+    <div class="num">0.83</div>
+    <div class="label">Detroit trajectory-transformer AUC (95% CI 0.77–0.89)</div>
+  </div>
+  <div class="h-card">
+    <div class="num">26</div>
+    <div class="label">NNT in Detroit High tier, at 4% population prevalence (RR 0.70)</div>
+  </div>
+</div>
+
+<h2>Analyses</h2>
+<div class="grid">
+
+  <div class="card">
+    <span class="tag">BASELINE</span>
+    <h3>Elastic-net baseline (Ghaemi replication)</h3>
+    <p>Per-cohort elastic-net classifier; cross-validated AUC and
+       patient-level bootstrap 95% CI. Replicates the cross-cohort
+       transportability failure reported in the original paper.</p>
+    <div class="links">
+      <a href="scripts/run_baseline.py">script</a>
+      <a href="results/baseline/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">STAGE I</span>
+    <h3>SCARF self-supervised pre-training</h3>
+    <p>Contrastive learning with random feature corruption to obtain
+       protein-level representations used downstream.</p>
+    <div class="links">
+      <a href="scripts/train_scarf.py">script</a>
+      <a href="results/stage1_scarf/">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">STAGE II</span>
+    <h3>PathwayNet (Reactome-informed)</h3>
+    <p>P-NET style neural network with inter-layer connectivity masked
+       to Reactome protein–pathway memberships. Trained per cohort.</p>
+    <div class="links">
+      <a href="scripts/train_stage2.py">script</a>
+      <a href="results/stage2_pathway/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">STAGE III</span>
+    <h3>PathwayNet + IRM, joint training</h3>
+    <p>Invariant Risk Minimisation across the two cohorts. Tests
+       whether the environment-aware penalty helps under two
+       environments.</p>
+    <div class="links">
+      <a href="scripts/train_stage3_irm.py">script</a>
+      <a href="results/stage3_irm/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ABLATION</span>
+    <h3>PathwayNet pooled, no IRM</h3>
+    <p>Ablation: pooled joint training without the IRM penalty. Used
+       to quantify what IRM adds in this two-environment setting.</p>
+    <div class="links">
+      <a href="scripts/train_ablation_pooled.py">script</a>
+      <a href="results/ablation_pooled/">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">DIAGNOSTICS</span>
+    <h3>Stanford fold-4 robustness</h3>
+    <p>Per-patient diagnostic of the most volatile cross-validation
+       fold; shows the dominant influence of a handful of women on
+       fold-level AUC in this small cohort.</p>
+    <div class="links">
+      <a href="scripts/diagnose_fold4.py">script</a>
+      <a href="results/diagnostics/">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">INTERPRETABILITY</span>
+    <h3>Pathway attribution</h3>
+    <p>Integrated gradients (Sundararajan 2017) and Cohen's <em>d</em>
+       on PathwayNet's super-pathway layer, identifying the most
+       discriminative biological processes.</p>
+    <div class="links">
+      <a href="scripts/interpret_pathways.py">script</a>
+      <a href="results/interpretability/">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS A</span>
+    <h3>Early-trimester prediction (&lt; 20 weeks)</h3>
+    <p>Restricts the classifier to samples drawn before 20 weeks of
+       gestation. Detroit baseline AUC rises from 0.67 to 0.81.</p>
+    <div class="links">
+      <a href="scripts/analysis_A_early_prediction.py">script</a>
+      <a href="results/A_early_prediction/">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS B</span>
+    <h3>AUC per gestational-age window</h3>
+    <p>Sliding 4-week windows from 8–12 to 28+ weeks; maps when the
+       proteomic signature is detectable in each cohort.</p>
+    <div class="links">
+      <a href="scripts/analysis_B_ga_windows.py">script</a>
+      <a href="results/B_ga_windows/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS C</span>
+    <h3>Decision-curve and clinical metrics</h3>
+    <p>Vickers and Elkin decision-curve analysis with explicit
+       Bayes recalibration to realistic population prevalence.</p>
+    <div class="links">
+      <a href="scripts/analysis_C_clinical_translation.py">script</a>
+      <a href="results/C_clinical_translation/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS D</span>
+    <h3>Pathway trajectories over gestation</h3>
+    <p>Mean activation trajectories per super-pathway across
+       gestational age, preeclamptic vs. control.</p>
+    <div class="links">
+      <a href="scripts/analysis_D_pathway_trajectories.py">script</a>
+      <a href="results/D_pathway_trajectories/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS E</span>
+    <h3>Trajectory transformer</h3>
+    <p>One-layer transformer over each woman's ordered sequence of
+       plasma samples; reaches AUC 0.83 in Detroit.</p>
+    <div class="links">
+      <a href="scripts/analysis_E_trajectory_model.py">script</a>
+      <a href="results/E_trajectory_model/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS G</span>
+    <h3>Three-tier risk stratification</h3>
+    <p>Low / Moderate / High clinical pathway with cohort-level
+       sensitivities, specificities and NNT.</p>
+    <div class="links">
+      <a href="scripts/analysis_G_risk_stratification.py">script</a>
+      <a href="results/G_risk_stratification/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS H</span>
+    <h3>Signed pathway graph + counterfactual</h3>
+    <p>Regression-derived signed pathway graph inspired by fuzzy
+       cognitive maps; per-pathway ±1 SD perturbations.</p>
+    <div class="links">
+      <a href="scripts/analysis_H_fcm_causal_map.py">script</a>
+      <a href="results/H_fcm_causal/README.md">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS J</span>
+    <h3>Calibration and tier sensitivity</h3>
+    <p>Brier score, calibration slope/intercept,
+       calibration-in-the-large, decile reliability diagram, and
+       4×5 sensitivity grid of tier thresholds.</p>
+    <div class="links">
+      <a href="scripts/analysis_J_calibration_and_tiers.py">script</a>
+      <a href="results/J_calibration/">results</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">ANALYSIS K</span>
+    <h3>Multi-prevalence decision-curve</h3>
+    <p>Net benefit at population prevalences of 2 %, 4 %, and 8 %.
+       Makes explicit at which prevalence the model stops being
+       clinically useful.</p>
+    <div class="links">
+      <a href="scripts/analysis_K_pop_dca.py">script</a>
+      <a href="results/K_pop_dca/">results</a>
+    </div>
+  </div>
+
+</div>
+
+<h2>Figures</h2>
+<p>Both PNG (for screen) and PDF (for print) live under
+<code>results/figures/</code>. Captions are in
+<a href="results/figures/captions.md">captions.md</a>.</p>
+
+<div class="fig-grid">
+  <div class="fig">
+    <a href="results/figures/figure_ga_curve.png"><img src="results/figures/figure_ga_curve.png" alt="AUC across gestational-age windows"></a>
+    <div class="cap">AUC across gestational-age windows.</div>
+  </div>
+  <div class="fig">
+    <a href="results/figures/figure_decision_curve.png"><img src="results/figures/figure_decision_curve.png" alt="Decision-curve analysis"></a>
+    <div class="cap">Decision-curve analysis with three-tier reading.</div>
+  </div>
+  <div class="fig">
+    <a href="results/figures/figure_pathway_trajectories.png"><img src="results/figures/figure_pathway_trajectories.png" alt="Pathway trajectories"></a>
+    <div class="cap">Super-pathway activation trajectories over gestation.</div>
+  </div>
+  <div class="fig">
+    <a href="results/figures/figure_fcm_causal_map.png"><img src="results/figures/figure_fcm_causal_map.png" alt="Signed pathway graph"></a>
+    <div class="cap">Regression-derived signed pathway graph.</div>
+  </div>
+  <div class="fig">
+    <a href="results/figures/figure_fcm_counterfactual_bars.png"><img src="results/figures/figure_fcm_counterfactual_bars.png" alt="Counterfactual bars"></a>
+    <div class="cap">Counterfactual ±1 SD per-pathway impact ranking.</div>
+  </div>
+  <div class="fig">
+    <a href="results/figures/figure_fcm_dose_response.png"><img src="results/figures/figure_fcm_dose_response.png" alt="Dose-response"></a>
+    <div class="cap">Continuous what-if curves per pathway.</div>
+  </div>
+  <div class="fig">
+    <a href="results/figures/figure_fcm_edge_heatmap.png"><img src="results/figures/figure_fcm_edge_heatmap.png" alt="Edge heatmap"></a>
+    <div class="cap">Standardised edge-weight matrix.</div>
+  </div>
+  <div class="fig">
+    <a href="results/figures/Figure_6.png"><img src="results/figures/Figure_6.png" alt="Calibration"></a>
+    <div class="cap">Two-panel reliability diagram (Detroit, Stanford).</div>
+  </div>
+  <div class="fig">
+    <a href="results/figures/Figure_S3.png"><img src="results/figures/Figure_S3.png" alt="Multi-prevalence DCA"></a>
+    <div class="cap">Net benefit at 2 % / 4 % / 8 % population prevalence.</div>
+  </div>
+</div>
+
+<h2>Reproducing</h2>
+<p>See <a href="README.md">README.md</a> for the full environment and
+the per-analysis run order.</p>
+
+</main>
+
+<footer>
+  Code is released under the MIT License; the Reactome flat files are
+  redistributed under CC BY 4.0. The plasma proteomic registry analysed
+  here is hosted on Figshare under
+  <a href="https://doi.org/10.6084/m9.figshare.7962998">doi 10.6084/m9.figshare.7962998</a>.
+</footer>
+
+</body>
+</html>

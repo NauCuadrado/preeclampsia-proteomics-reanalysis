@@ -1,0 +1,28 @@
+{
+  "setup": {
+    "ga_cutoff": 20.0,
+    "aspirin_rr": 0.7,
+    "population_prevalence": 0.04,
+    "seed": 0
+  },
+  "stanford_early": {
+    "n_samples": 62,
+    "n_patients": 36,
+    "auc": 0.7721123829344433,
+    "cutoffs": {
+      "Youden": 0.33635266816788245,
+      "Sens >= 0.80": 0.23401259079306494,
+      "Sens >= 0.90": 0.07898096036983059
+    }
+  },
+  "detroit_early": {
+    "n_samples": 221,
+    "n_patients": 149,
+    "auc": 0.7921223513328776,
+    "cutoffs": {
+      "Youden": 0.3150955982165868,
+      "Sens >= 0.80": 0.18764684183708416,
+      "Sens >= 0.90": 0.05495374412580853
+    }
+  }
+}
