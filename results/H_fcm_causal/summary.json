@@ -1,0 +1,45 @@
+{
+  "n_patients": 166,
+  "n_pe": 76,
+  "intercept_PE": -0.7495967763566924,
+  "feat_to_pe_weights": {
+    "Age": -0.12954645646813545,
+    "BMI": 0.13398370048694833,
+    "Gravidity": 0.32996569707815165,
+    "Parity": 0.07530070770606806,
+    "R-HSA-449147": 0.7900847866063023,
+    "R-HSA-392499": 1.3905781910002692,
+    "R-HSA-168249": 0.7331923260510891,
+    "R-HSA-512988": 0.9451053835844128,
+    "R-HSA-5621481": -0.8032040802466127,
+    "R-HSA-9013694": -1.859598969887194,
+    "R-HSA-9612973": -0.9295721925717054,
+    "R-HSA-5576891": -0.5456988825623104
+  },
+  "top_3_risk_reducing": [
+    {
+      "pathway_id": "R-HSA-9013694",
+      "pathway_name": "NOTCH4 signaling",
+      "perturbation": "+1 SD",
+      "baseline_risk": 0.32090916758495297,
+      "counterfactual_risk": 0.06854893749571546,
+      "delta_risk": -0.2523602300892375
+    },
+    {
+      "pathway_id": "R-HSA-392499",
+      "pathway_name": "Protein metabolism",
+      "perturbation": "-1 SD",
+      "baseline_risk": 0.32090916758495297,
+      "counterfactual_risk": 0.10525291087982137,
+      "delta_risk": -0.2156562567051316
+    },
+    {
+      "pathway_id": "R-HSA-512988",
+      "pathway_name": "IL-3/IL-5/GM-CSF",
+      "perturbation": "-1 SD",
+      "baseline_risk": 0.32090916758495297,
+      "counterfactual_risk": 0.15515846077595177,
+      "delta_risk": -0.1657507068090012
+    }
+  ]
+}
