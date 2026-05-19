@@ -1,6 +1,6 @@
 """Analysis C — Decision-curve analysis and clinical operating characteristics.
 
-Translates the headline AUC of Analysis A (Detroit early baseline, AUC 0.81)
+Translates the headline AUC of Analysis A (Detroit early baseline, AUC 0.83, 95% CI 0.76-0.90)
 into the numbers that obstetric reviewers actually want:
 
   - Operating characteristics (sensitivity, specificity, PPV, NPV) at
@@ -244,5 +244,4 @@ def main():
     print(" - summary.json")
 
 
-if __name__ == "__main__":
-    main()
+if __name__ == "__ma

@@ -49,8 +49,9 @@ Windows with fewer than 25 samples, 8 patients, 3 PE patients or
    window (before 16 weeks), making it a strong second-trimester
    screening checkpoint.
 
-4. **The early pooled signal (Analysis A: <20 w pooled AUC 0.81) exceeds
-   any single early window in Analysis B (0.66 - 0.69).** The pooled
+4. **The early pooled signal (Analysis A: <20 w pooled AUC 0.83, 95% CI
+   0.76–0.90) exceeds any single early window in Analysis B (0.66 - 0.69).**
+   The pooled
    improvement implies the signature carries longitudinal information
    that no single timepoint captures. This is the argument for the
    trajectory model planned in Analysis E.
@@ -84,4 +85,4 @@ second-trimester screening checkpoint."
 * Adding a second model (PathwayNet) per window would let us check if
   the pathway-aware encoder shifts the peak or smooths the dip.
 * The figure should overlay a vertical band marking the aspirin window
-  (before 16 weeks) to anchor the clinical narrative.
+  (before 16 weeks) to anchor t

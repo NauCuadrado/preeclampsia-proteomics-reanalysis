@@ -62,8 +62,9 @@ methodological details required to interpret each figure on its own.
 > signaling. The bottom row (e–h) displays pathways selected by the
 > most negative Cohen's d in preeclampsia samples (↓ in PE): C-type
 > lectin receptors, Signaling by NOTCH4, Autophagy, and Cardiac
-> conduction. Activations diverge between PE and Control trajectories
-> as early as 8–12 weeks of gestation in every panel; the cream band
+> conduction. Mean group activations show visible separation between PE
+> and Control trajectories from early gestation, including the 8–12 week
+> interval in multiple panels; the cream band
 > marks the aspirin prophylaxis window (< 16 weeks). The model
 > recovered these pathways from the data alone, without prior
 > knowledge of preeclampsia biology; the recovered signature combines
@@ -81,4 +82,4 @@ methodological details required to interpret each figure on its own.
 3. **Figure 3** — pathway trajectories (biological narrative).
 
 *(Optional supplementary figures: ROC curves per stage, calibration
-plots, and the per-fold AUC distribution for the trajectory transformer.)*
+plots, and the per-fold

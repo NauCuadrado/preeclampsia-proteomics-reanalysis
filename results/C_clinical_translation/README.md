@@ -1,6 +1,6 @@
 # Analysis C — Clinical translation and decision-curve analysis
 
-Converts the headline AUC from Analysis A (Detroit early, AUC ~0.81) into
+Converts the headline AUC from Analysis A (Detroit early, AUC 0.83, 95% CI 0.76–0.90) into
 clinically actionable metrics: sensitivity, specificity, positive and
 negative predictive values, number-needed-to-treat with aspirin, and the
 Vickers decision-curve net benefit.
@@ -103,4 +103,4 @@ Outputs in this folder:
 * NNT is back-of-envelope: assumes aspirin RR 0.70 (point estimate from
   ASPRE-type trials) and full adherence.
 * External validation in a non-Wayne-State, non-Stanford cohort is the
-  obvious next step (Analysis F, future work).
+  obvious next step (Analysi
