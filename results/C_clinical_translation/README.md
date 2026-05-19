@@ -15,14 +15,18 @@ Vickers decision-curve net benefit.
 * Aspirin assumed to reduce PE risk by 30 % (RR 0.70, consensus from
   meta-analyses).
 
-## AUC (out-of-fold)
+## AUC (out-of-fold, sample-level)
 
 | Cohort           | AUC   |
 |------------------|------:|
 | Stanford early   | 0.77  |
 | Detroit early    | 0.79  |
 
-(These match the bootstrap CV values reported in Analysis A within rounding.)
+These AUC values correspond to the out-of-fold sample-level predictions
+used here for operating-characteristic and decision-curve calculations.
+They differ from the manuscript headline AUCs, which are patient-level
+estimates reported in Analysis A: Detroit 0.83 (95% CI 0.76–0.90) and
+Stanford 0.80 (95% CI 0.62–0.93).
 
 ## Operating characteristics at three clinically relevant cutoffs
 
@@ -53,14 +57,15 @@ Vickers decision-curve net benefit.
    competitive with the FMF combined first-trimester screening
    (reported NNT 30-50 in randomized aspirin trials such as ASPRE).
 
-3. **Stanford and Detroit converge.** Despite radically different
-   demographic composition (Stanford predominantly White, n=36;
-   Detroit predominantly African American, n=166), the operating
-   characteristics at the Youden cutoff agree within rounding
+3. **Stanford and Detroit show similar operating characteristics.**
+   Despite different demographic composition (Stanford predominantly
+   White, n=36; Detroit predominantly African American, n=166), the
+   operating characteristics at the Youden cutoff are similar
    (Sens 0.74-0.75, Spec 0.74-0.75, PPV_pop 10.7-11.2 %, NNT 30-31).
-   This is the strongest evidence in the manuscript that the
-   first-half-pregnancy proteomic signature is *populationally
-   invariant*.
+   This is a consistent pattern across cohorts within the same
+   registry; it does not constitute external validation, as both
+   cohorts derive from the original Ghaemi 2022 dataset and Stanford
+   is small (n=36).
 
 4. **Sensitivity 0.90 trades off too much specificity** (drops to
    0.29-0.36). For a prenatal screening test, the Youden or
@@ -74,10 +79,11 @@ Vickers decision-curve net benefit.
 > specificity 0.75) raises the post-test probability of preeclampsia
 > from 4 % to 11 %, with a number-needed-to-treat of 30 women with
 > low-dose aspirin to prevent one case (assuming aspirin RR 0.70).
-> Both cohorts (Stanford n=36, Detroit n=166) yield the same operating
-> characteristics despite radically different demographic composition,
-> evidence that the pre-clinical proteomic signature transports across
-> populations.*
+> Both cohorts (Stanford n=36, Detroit n=166) yield similar operating
+> characteristics despite different demographic composition, a
+> consistent pattern that is hypothesis-generating but not external
+> validation, since both cohorts are drawn from the original Ghaemi
+> 2022 registry.*
 
 ## Reproducing
 

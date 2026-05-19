@@ -40,9 +40,10 @@ prenatal-care pathway.
   the cost of doubling the NNT (≈ 49). This trade-off is the
   clinically meaningful sensitivity-vs-treatment-burden choice the
   pathway exposes.
-* Both cohorts converge on a High-tier prevalence of 70 %, despite
-  their demographic differences — strong evidence that the
-  three-tier pathway is transportable.
+* Both cohorts showed a similar High-tier observed prevalence of 70 %,
+  suggesting a comparable risk-tier pattern across cohorts. This is not
+  external validation: Stanford has only 36 women, and both cohorts are
+  drawn from the same original registry.
 
 ## Suggested manuscript paragraph
 
@@ -53,10 +54,11 @@ prenatal-care pathway.
 > cases (observed prevalence 70 %); applied at a realistic 4 %
 > population prevalence, treating this tier with low-dose aspirin
 > (assuming RR = 0.70) yields a number-needed-to-treat of 26 to
-> prevent one case of preeclampsia. Both cohorts converge on the same
-> High-tier prevalence of 70 %, supporting the transportability of
-> this three-tier pathway despite the demographic differences between
-> Stanford and Detroit.*
+> prevent one case of preeclampsia. Both cohorts showed a similar
+> High-tier observed prevalence of 70 %, suggesting a comparable
+> risk-tier pattern across cohorts; however, this should not be
+> interpreted as external validation because Stanford is small (n = 36)
+> and both cohorts come from the original registry.*
 
 ## Reproducing
 
